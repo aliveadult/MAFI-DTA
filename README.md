@@ -23,7 +23,7 @@ To ensure the accuracy and generalisation capability of the model, this study us
 
 Users can download the datasets based on their characteristics and research needs, perform corresponding preprocessing operations, and fully leverage the advantages of these datasets to enhance model performance and generalisation capabilities.
 
-[### Protein Contact Map
+### Protein Contact Map
 
 Before starting model training, we use the ESM3 model to predict contact maps. The ESM3 model can predict the spatial proximity relationships between atoms in protein-ligand complexes based on protein sequence information, thereby generating corresponding contact maps. These contact maps include important details such as contact locations, contact types, and contact strengths, providing rich structural feature data for model training and helping the model better understand the interaction patterns between proteins and ligands.
 
